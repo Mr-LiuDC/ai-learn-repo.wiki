@@ -1,1 +1,0 @@
-welcome to this new page.
