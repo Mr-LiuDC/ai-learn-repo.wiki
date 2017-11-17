@@ -16,6 +16,7 @@ Welcome to the ai-learn-repo wiki!
 [Matplotlib官网](https://matplotlib.org)<br>
 [Pandas官网](pandas.pydata.org)<br>
 [Scikit-learn官网](scikit-learn.org)<br>
+[这是一个有趣的site](http://cs.stanford.edu/people/karpathy/convnetjs/)<br>
 
 
 
